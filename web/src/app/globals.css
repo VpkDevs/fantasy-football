@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=VCR+OSD+Mono&display=swap');
+
+:root {
+  --color-abyss: #020024;
+  --color-void: #0a0a0a;
+  --color-midnight: #0c0a24;
+  --color-nebula: #090979;
+  --color-plasma: #00d4ff;
+  --color-ectoplasm: #7effdb;
+  --color-supernova: #ff00c8;
+  --color-glitch-1: #ff00c8;
+  --color-glitch-2: #00d4ff;
+  --color-text-primary: #ededed;
+  --color-text-secondary: #a0a0a0;
+  --color-text-glow: #ffffff;
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-shadow: rgba(0, 212, 255, 0.5);
+
+  --font-gothic: 'UnifrakturMaguntia', cursive;
+  --font-vapor: 'VCR OSD Mono', monospace;
+
+  --background: var(--color-void);
+  --foreground: var(--color-text-primary);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-vapor);
+  --font-mono: var(--font-vapor);
+}
+
+@keyframes glitch {
+  0% {
+    text-shadow: 0.05em 0 0 var(--color-glitch-1), -0.05em 0 0 var(--color-glitch-2);
+  }
+  14% {
+    text-shadow: 0.05em 0 0 var(--color-glitch-1), -0.05em 0 0 var(--color-glitch-2);
+  }
+  15% {
+    text-shadow: -0.05em -0.025em 0 var(--color-glitch-1), 0.025em 0.025em 0 var(--color-glitch-2);
+  }
+  49% {
+    text-shadow: -0.05em -0.025em 0 var(--color-glitch-1), 0.025em 0.025em 0 var(--color-glitch-2);
+  }
+  50% {
+    text-shadow: 0.025em 0.05em 0 var(--color-glitch-1), 0.05em 0 0 var(--color-glitch-2);
+  }
+  99% {
+    text-shadow: 0.025em 0.05em 0 var(--color-glitch-1), 0.05em 0 0 var(--color-glitch-2);
+  }
+  100% {
+    text-shadow: -0.025em 0 0 var(--color-glitch-1), -0.05em -0.025em 0 var(--color-glitch-2);
+  }
+}
+
+@keyframes background-pan {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+body {
+  background-color: var(--background);
+  background-image: linear-gradient(45deg, var(--color-abyss) 0%, var(--color-midnight) 25%, var(--color-nebula) 50%, var(--color-midnight) 75%, var(--color-abyss) 100%);
+  background-size: 400% 400%;
+  color: var(--foreground);
+  font-family: var(--font-vapor), monospace;
+  animation: background-pan 20s ease infinite;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-gothic), cursive;
+  color: var(--color-supernova);
+  text-shadow: 0 0 5px var(--color-supernova), 0 0 10px var(--color-supernova), 0 0 15px var(--color-plasma);
+  animation: glitch 5s linear infinite;
+}
+
+.glitch-effect {
+  animation: glitch 3s linear infinite alternate-reverse;
+}
+
+.clickable {
+  transition: all 0.2s ease-in-out;
+}
+
+.clickable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px var(--color-shadow);
+  color: var(--color-ectoplasm);
+  text-shadow: 0 0 5px var(--color-ectoplasm);
+}
+
+.clickable:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 5px var(--color-shadow);
+}
+
+.scroll-effect {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.scroll-effect.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

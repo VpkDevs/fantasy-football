@@ -1,0 +1,19 @@
+[
+  {"id":"p_qb_1","name":"Elite QB","team":"ABC","position":"QB","bye_week":7,"adp":12.3,"projection":350.0,"risk":0.2},
+  {"id":"p_qb_2","name":"Solid QB","team":"DEF","position":"QB","bye_week":9,"adp":60.0,"projection":295.0,"risk":0.25},
+
+  {"id":"p_rb_1","name":"RB Workhorse","team":"GHI","position":"RB","bye_week":10,"adp":3.2,"projection":300.0,"risk":0.3},
+  {"id":"p_rb_2","name":"RB Upside","team":"JKL","position":"RB","bye_week":11,"adp":20.0,"projection":260.0,"risk":0.35},
+  {"id":"p_rb_3","name":"RB Flex","team":"MNO","position":"RB","bye_week":7,"adp":75.0,"projection":210.0,"risk":0.4},
+
+  {"id":"p_wr_1","name":"WR Alpha","team":"PQR","position":"WR","bye_week":6,"adp":5.5,"projection":300.0,"risk":0.25},
+  {"id":"p_wr_2","name":"WR Target Hog","team":"STU","position":"WR","bye_week":8,"adp":18.0,"projection":270.0,"risk":0.28},
+  {"id":"p_wr_3","name":"WR BoomBust","team":"VWX","position":"WR","bye_week":13,"adp":50.0,"projection":235.0,"risk":0.45},
+
+  {"id":"p_te_1","name":"Elite TE","team":"YZA","position":"TE","bye_week":9,"adp":15.0,"projection":240.0,"risk":0.2},
+  {"id":"p_te_2","name":"Solid TE","team":"BCD","position":"TE","bye_week":5,"adp":80.0,"projection":180.0,"risk":0.35},
+
+  {"id":"p_k_1","name":"K Accurate","team":"EFG","position":"K","bye_week":8,"adp":160.0,"projection":145.0,"risk":0.15},
+  {"id":"p_dst_1","name":"Top Defense","team":"HIJ","position":"DST","bye_week":7,"adp":140.0,"projection":155.0,"risk":0.2}
+]
+

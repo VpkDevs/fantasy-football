@@ -1,0 +1,16 @@
+{
+  "lg1": {
+    "league_id": "lg1",
+    "name": "Test",
+    "scoring": "ppr",
+    "roster": {
+      "QB": 1,
+      "RB": 2,
+      "WR": 2,
+      "TE": 1,
+      "K": 1,
+      "DST": 1
+    },
+    "bench_slots": 6
+  }
+}
