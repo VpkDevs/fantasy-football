@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
 import { Button, Alert, Modal } from '@/components/ui';
+import { api } from '@/lib/api';
 import LeagueConnection from './LeagueConnection';
 
 interface League {
@@ -40,12 +41,12 @@ export default function LeagueManagement({ onLeagueSelected }: LeagueManagementP
       setLoading(true);
       setError('');
       
-      if (!user?.id) {
+      if (!user?.email) {
         setError('User not authenticated');
         return;
       }
       
-      const leaguesData = await api<League[]>(`/league/user/${user.id}`);
+      const leaguesData = await api<League[]>(`/league/user/${encodeURIComponent(user.email)}`);
       setLeagues(leaguesData);
     } catch (err: unknown) {
       console.error('Failed to fetch leagues:', err);
