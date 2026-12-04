@@ -48,3 +48,12 @@ We haven’t installed dependencies on your machine yet. If you approve, we’ll
 - Data schemas and endpoints are intended to be stable so a frontend can be built in parallel.
 - We’ll expand unit/integration tests as we lock down behavior.
 
+
+## Setup
+
+    pip install -r requirements.txt
+    python -m pytest -q tests
+
+## License
+
+MIT, see LICENSE.
